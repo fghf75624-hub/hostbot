@@ -6,7 +6,7 @@
     "type": "offline"
   },
   "server": {
-    "ip": "Banana014566.aternos.me:46078",
+    "ip": "Banana014566.aternos.me",
     "port": 46078,
     "version": "",
     "try-creative": false
